@@ -1,0 +1,13 @@
+scenario,action,hypothetical_return
+权益下跌20%＋黄金上涨10%,defensive,-0.034999999999999996
+利率上行100bp（债券假设久期4）,defensive,-0.012
+黄金下跌15%,defensive,-0.033
+股债金同步下跌,defensive,-0.1086
+权益下跌20%＋黄金上涨10%,balanced,-0.095
+利率上行100bp（债券假设久期4）,balanced,-0.0076
+黄金下跌15%,balanced,-0.028499999999999998
+股债金同步下跌,balanced,-0.1577
+权益下跌20%＋黄金上涨10%,offensive,-0.14250000000000002
+利率上行100bp（债券假设久期4）,offensive,-0.004
+黄金下跌15%,offensive,-0.015
+股债金同步下跌,offensive,-0.1785
