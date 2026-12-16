@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy>=1.11
+scikit-learn
+torch
+joblib
+plotly

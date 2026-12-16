@@ -1,0 +1,13 @@
+{
+  "configs": 64,
+  "trades": 6523,
+  "rows": 107840,
+  "min_cash": 10.119700000000703,
+  "odd_buys": 0,
+  "nonprior_signals": 0,
+  "same_day_both": 0,
+  "solver": {
+    "optimal": 5090,
+    "floor": 340
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "cutoff": "2026-12-16",
+  "last_historical_date": "2026-12-15",
+  "capital": 10000,
+  "frequency": 20,
+  "models": [
+    "equal",
+    "rp",
+    "hrp",
+    "trend",
+    "vol",
+    "hmm",
+    "jepa",
+    "half",
+    "rotation"
+  ],
+  "post_cutoff_days": 0,
+  "post_cutoff_return": null,
+  "sha256": {
+    "frozen_etf.zip": "87fc40455f58289ab78f22e466c854c282bce2452271d4a5ca4487423d719226",
+    "run.py": "49dbc5f3795725bd5e67d49db28ac5bb23660683452a341fa7a2c0e45a678cc4",
+    "paper_update.py": "a641d732134f18b1f3ca8b3b10f262061b743e3541bf9098cec37153aec1e57c",
+    "prior_inputs.npz": "fa5e671504078e12cded486516d98f38e7cf490f0d1bd3824c6dde3ac06b7c13",
+    "stock_actions.csv": "a11f25f6ba337b0fa54c89ee8bc325e449abe5edbf13fcb4345adaa7b094b3ff",
+    "results_final/frozen_params.joblib": "2b2c60e606392dcd57e00c1faa9271455313ce428cc19193cf913b59836e0c56",
+    "results_final/jepa_2026_17.pt": "287d49b8aa33d690e540bdf51d6aafa6598b31f0826030b5697a9fa39268cb0b",
+    "results_final/jepa_2026_29.pt": "551868750a82675df48ab70eaffdf631f41236dd69846de0a7b5f9c6ff68bbfa",
+    "results_final/jepa_2026_43.pt": "cd4ccbf6efbc58f8d2c8de8124e2f0ce16fcc6372701b6ebdbcec6b52b89630c"
+  }
+}
