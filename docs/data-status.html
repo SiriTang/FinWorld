@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinWorld · Data Infrastructure V0.8</title><style>body{margin:0;background:#F7F7FB;color:#292D3C;font:15px/1.6 system-ui}main{max-width:1060px;margin:auto;padding:30px}a{color:#536A97}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}.panel{background:#FFFFFF;border:1px solid #E1E1EB;border-radius:10px;padding:20px;margin:14px 0}.kpi{font-size:28px;font-weight:700}.muted{color:#626878}table{width:100%;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #E1E1EB;text-align:left;white-space:nowrap}.scroll{overflow:auto}
+/* FinWorld V1.0 · Mist palette — UI-only */
+:root{color-scheme:light;--lavender:#CAC8EF;--mist-blue:#96B5E3;--sage:#A5C59C;--graphite:#292D3C;--focus:#546D9D}
+body{background:#F7F7FB;background-image:linear-gradient(115deg,#F1F0FA 0%,#F9FAFC 52%,#F0F5EE 100%);background-attachment:fixed}
+header{background:rgba(255,255,255,.88);border-bottom-color:#E1E1EB}
+.panel{box-shadow:0 2px 10px rgba(49,54,75,.035);border-color:#E1E1EB}
+button,select,input,textarea{transition:border-color .15s,background-color .15s,box-shadow .15s}
+button:not(:disabled):hover{border-color:#96B5E3;box-shadow:0 2px 8px rgba(69,85,124,.10)}
+button.primary,button.action{background:#CAC8EF;color:#292D3C;border:1px solid #B7B4E3}
+button.primary:not(:disabled):hover,button.action:not(:disabled):hover{background:#BDBBE9}
+a:hover{color:#3C517C}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #546D9D;outline-offset:2px}
+nav button.active,nav button:hover{background:#E8E6F7;color:#3E4770}
+th{background:#F4F4FA;color:#545B6C}
+tbody tr:hover{background:#F4F6F9}
+.note,.notice{background:#F8F1E8;color:#755538;border-radius:7px}
+.pos{color:#496C45}.neg{color:#A04756}
+input[type=range]{accent-color:#6B88B5}
+::selection{background:#CAC8EF;color:#292D3C}
+
+.grid>.panel:nth-child(3n+1){border-top:3px solid #CAC8EF}
+.grid>.panel:nth-child(3n+2){border-top:3px solid #96B5E3}
+.grid>.panel:nth-child(3n){border-top:3px solid #A5C59C}
+svg.chart{background:#FFF;border-radius:6px}
+.legend i{outline:1px solid rgba(57,63,80,.18)}
+</style><main><a href="index.html">← Research terminal V0.7</a><h1>FinWorld <span style="color:#536A97">Data Infrastructure</span></h1><p class="muted">V0.8 · Public architecture &amp; historical import snapshot</p><div class="panel">Static public demonstration. The private local API and database are not hosted on GitHub Pages. No live data feed or independent forward returns are displayed.</div><div class="grid"><div class="panel">Historical OHLC records<div class="kpi">1,518,980</div></div><div class="panel">Equity symbols<div class="kpi">373</div></div><div class="panel">ETF symbols<div class="kpi">22</div></div><div class="panel">CSV files catalogued<div class="kpi">1,296</div></div></div><div class="panel"><h2>Historical coverage</h2><div class="scroll"><table><thead><tr><th>Asset class</th><th>Variant</th><th>Symbols</th><th>Rows</th><th>Last date</th></tr></thead><tbody><tr><td>ETF</td><td>raw</td><td>22</td><td>52,204</td><td>2026-12-15</td></tr><tr><td>futures_continuous</td><td>raw</td><td>26</td><td>65,309</td><td>2026-12-15</td></tr><tr><td>index</td><td>raw</td><td>10</td><td>23,717</td><td>2026-12-15</td></tr><tr><td>industry_index</td><td>raw</td><td>31</td><td>77,486</td><td>2026-12-15</td></tr><tr><td>metal_spot</td><td>raw</td><td>3</td><td>7,234</td><td>2026-12-15</td></tr><tr><td>stock</td><td>hfq</td><td>373</td><td>645,927</td><td>2026-12-15</td></tr><tr><td>stock</td><td>raw</td><td>373</td><td>647,103</td><td>2026-12-15</td></tr><tr><td>bond_index</td><td>value</td><td>1</td><td>2,738</td><td>2026-12-15</td></tr></tbody></table></div><p class="muted">1,232 invalid records excluded; 457 CSV files catalogued but not normalized. Original source files are private. Volumes may use different provider units.</p></div><div class="panel"><h2>Architecture</h2><p>AKShare / imported archives → data validation → SQLite with immutable historical prices → read-only loopback HTTP API → local terminal.</p><p>Provider quote snapshots are separate from daily bars. Live acquisition is unverified in the sandbox. Frozen V0.6 protocol remains unchanged: 0 independent sessions; no forward return.</p><p>7 software tests passed; 7 HTTP route checks; 9/9 frozen artifact hash checks. No new model training or backtest in this release.</p></div></main></html>

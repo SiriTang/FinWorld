@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinWorld V0.9 | Agent demo</title><style>body{margin:0;background:#F7F7FB;color:#292D3C;font:15px/1.65 system-ui,sans-serif}*{box-sizing:border-box}main{max-width:1000px;margin:auto;padding:28px 20px}a{color:#536A97}header{border-bottom:1px solid #E1E1EB;padding:18px 5%;display:flex;justify-content:space-between;flex-wrap:wrap}h1{font-size:clamp(26px,4vw,40px);line-height:1.25}h2{font-size:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel{background:#FFFFFF;border:1px solid #E1E1EB;border-radius:14px;padding:20px}.tag{color:#536A97;font-size:13px;letter-spacing:1px}small,p{color:#626878}input,select,button{font:inherit;color:inherit;border:1px solid #C8CAD9;background:#FBFBFE;border-radius:8px;padding:10px;width:100%;margin:5px 0 12px}button{background:#536A97;color:#292D3C;font-weight:700;cursor:pointer}label{display:block}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#FBFBFE;border-radius:8px;padding:12px}.num{font-size:34px;font-weight:700;color:#536A97}.note{background:#F8F1E8;color:#755538;padding:12px;border-radius:8px}@media(max-width:700px){.grid{grid-template-columns:1fr}}
+/* FinWorld V1.0 · Mist palette — UI-only */
+:root{color-scheme:light;--lavender:#CAC8EF;--mist-blue:#96B5E3;--sage:#A5C59C;--graphite:#292D3C;--focus:#546D9D}
+body{background:#F7F7FB;background-image:linear-gradient(115deg,#F1F0FA 0%,#F9FAFC 52%,#F0F5EE 100%);background-attachment:fixed}
+header{background:rgba(255,255,255,.88);border-bottom-color:#E1E1EB}
+.panel{box-shadow:0 2px 10px rgba(49,54,75,.035);border-color:#E1E1EB}
+button,select,input,textarea{transition:border-color .15s,background-color .15s,box-shadow .15s}
+button:not(:disabled):hover{border-color:#96B5E3;box-shadow:0 2px 8px rgba(69,85,124,.10)}
+button.primary,button.action{background:#CAC8EF;color:#292D3C;border:1px solid #B7B4E3}
+button.primary:not(:disabled):hover,button.action:not(:disabled):hover{background:#BDBBE9}
+a:hover{color:#3C517C}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #546D9D;outline-offset:2px}
+nav button.active,nav button:hover{background:#E8E6F7;color:#3E4770}
+th{background:#F4F4FA;color:#545B6C}
+tbody tr:hover{background:#F4F6F9}
+.note,.notice{background:#F8F1E8;color:#755538;border-radius:7px}
+.pos{color:#496C45}.neg{color:#A04756}
+input[type=range]{accent-color:#6B88B5}
+::selection{background:#CAC8EF;color:#292D3C}
+
+.grid>.panel:nth-child(3n+1){border-top:3px solid #CAC8EF}
+.grid>.panel:nth-child(3n+2){border-top:3px solid #96B5E3}
+.grid>.panel:nth-child(3n){border-top:3px solid #A5C59C}
+svg.chart{background:#FFF;border-radius:6px}
+.legend i{outline:1px solid rgba(57,63,80,.18)}
+
+.user{background:#E8E6F7}.badge{background:#F0F5EE;color:#496C45}.metric{background:#EDF3FB}button:not(.primary){background:#F0EFF9}
+
+button{background:#CAC8EF;color:#292D3C;border:1px solid #B7B4E3}
+</style><body><header><b>FinWorld Terminal / V0.9</b><a href="index.html">← Research overview</a></header><main><div class="tag">PUBLIC DEMO · NO API KEY · NO PRIVATE DATA</div><h1>Financial Research Agent</h1><p>工具驱动的金融投研助手。此公开版为浏览器内执行的假设情景计算器，非实时行情、非远程 LLM 服务。</p><div class="note">私人本地版接入真实 SQLite 数据库与可选 LLM 工具选择；公开版仅演示可复核的情景工具，所有输入均为假设，不上传任何持仓数据。</div><div class="grid" style="margin-top:18px"><section class="panel"><h2>01 / 情景输入</h2><label>模拟本金 (元)<input id="capital" type="number" value="10000" min="1"></label><label>黄金权重 (%)<input id="weight" type="number" value="19" min="0" max="100"></label><label>自然语言情景（限定格式）<input id="question" value="假设黄金ETF下跌15%"></label><small>例如“假设黄金ETF上涨10%”或“假设黄金ETF下跌15%”。其余资产冲击假设为0。</small><button id="run">执行情景工具 →</button></section><section class="panel"><h2>02 / 工具输出</h2><div class="tag">HYPOTHETICAL SCENARIO</div><div class="num" id="out">—</div><p id="detail">点击执行，计算假设组合损益。</p><pre id="trace">No tool executed.</pre></section></div><div class="panel" style="margin-top:15px"><h2>03 / Research validation</h2><p>V0.9 私人快照自动化测试：36/36 通过（29 项 Agent、7 项数据仓库）。外部 LLM 协议仅模拟测试，实际付费 API 未调用；本地 HTTP 实测已通过。没有新增前向模拟盘收益。</p><a href="https://github.com/SiriTang/FinWorld">GitHub source and research notes ↗</a></div></main><script>const $=x=>document.getElementById(x);$('run').onclick=()=>{const m=$('question').value.trim().match(/^假设黄金ETF(下跌|上涨)(\d+(?:\.\d+)?)%$/),c=Number($('capital').value),w=Number($('weight').value);if(!m||!Number.isFinite(c)||c<=0||!Number.isFinite(w)||w<0||w>100){$('out').textContent='无法执行';$('detail').textContent='请输入明确冲击及有效参数。';$('trace').textContent='Validation failed; no result.';return}const s=Number(m[2])/100*(m[1]==='下跌'?-1:1);if(!Number.isFinite(s)||s< -1||s>10){$('out').textContent='无法执行';$('detail').textContent='冲击超出范围。';$('trace').textContent='Validation failed; no result.';return}const r=w/100*s;$('out').textContent=(r*100).toFixed(2)+'%';$('detail').textContent='假设损益 '+(c*r).toFixed(2)+' 元；冲击后资产 '+(c*(1+r)).toFixed(2)+' 元。非预测，不含费用。';$('trace').textContent=JSON.stringify({tool:'scenario',classification:'hypothetical',inputs:{capital:c,gold_weight:w/100,gold_shock:s,other_shocks:0},source:'user assumptions; no market data'},null,2)};</script></body></html>

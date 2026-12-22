@@ -1,0 +1,30 @@
+[
+  {
+    "name": "ETF-JEPA",
+    "version": "V0.6",
+    "purpose": "annual checkpoints; read-only",
+    "artifacts": [],
+    "private_artifact_count": 21
+  },
+  {
+    "name": "Low-frequency Alpha",
+    "version": "V0.4b",
+    "purpose": "Ridge 20/60-day; historical artifacts only",
+    "artifacts": [],
+    "private_artifact_count": 28
+  },
+  {
+    "name": "Allocation policy",
+    "version": "V0.6",
+    "purpose": "frozen parameters and research implementation",
+    "artifacts": [],
+    "private_artifact_count": 2
+  },
+  {
+    "name": "Conditional risk & RL",
+    "version": "V0.7",
+    "purpose": "historical research terminal; no online retraining",
+    "artifacts": [],
+    "private_artifact_count": 0
+  }
+]
