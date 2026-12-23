@@ -1,0 +1,248 @@
+[
+  {
+    "name": "ETF-JEPA",
+    "version": "V0.6",
+    "purpose": "annual checkpoints; read-only",
+    "artifacts": [
+      {
+        "path": "baseline_v06/results_final/jepa_2020_17.pt",
+        "sha256": "64597cd8b9f581a9a50a1e072bcc5247a3aa88a0c4a850c47ab2f6db69c0f257"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2020_29.pt",
+        "sha256": "72917ed155f8932bae73b5af5dd5782fbba3888ce4992026ace4607c1673bc8b"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2020_43.pt",
+        "sha256": "1b1baf7ed52a0c0041fbcb60d7af1a1c80b0a386addacd399247365272cb2d3a"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2021_17.pt",
+        "sha256": "796c479fa549b7f7cf2e2f5732d45f9e5f7faa966aa6242364405f8161358dc3"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2021_29.pt",
+        "sha256": "fe09ec14cd0f68f1d2826a3b3ce0c59f0034f7ae929b365a9da7d710825fa7e4"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2021_43.pt",
+        "sha256": "21f5e9d236ddf9bf470261b2c68b93b0c38650a0771a887ef963e475197cf27f"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2022_17.pt",
+        "sha256": "62fcadcc08ce263bc2cd56ac5995534154bda2703b59dc51149e5c80cfb46364"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2022_29.pt",
+        "sha256": "336eab0955342354505f2416b47728cd8061659949372963e141eb40c355a013"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2022_43.pt",
+        "sha256": "5d8a314ff52d53f9affda5f14422440ae1f1f4fd26a686cc1986b60947338add"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2023_17.pt",
+        "sha256": "1b9f82cacdf3e48dc4489acc812862f3b87dd98ca5163c1c7821f2452d64a30e"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2023_29.pt",
+        "sha256": "1f33b0fd256445a7f3a726d9b38e65518d51f4c166c9087f052e8273a5704204"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2023_43.pt",
+        "sha256": "5bab780900d7f6ffb4d0e1f1de3578d2921fdb10b50eaa97d656ef14a4d96a14"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2024_17.pt",
+        "sha256": "9b11dc64aff73dea7790ac66d7a037930d1fa158fc2e7db61fc5a661049cb6ac"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2024_29.pt",
+        "sha256": "40b5e4febe74ca3b7f6f4465dd540f9ad860620f8a21f5489712b90b11960bb6"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2024_43.pt",
+        "sha256": "ccf52228aa932300a07b8ab257aafe45a4071ca242c65b648232936749b123c4"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2025_17.pt",
+        "sha256": "1d483c721a107b14bd9e0d8fc65d2f41aaced5248f6b3aa6c0d3b391562b4bdc"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2025_29.pt",
+        "sha256": "107b1afdb495ca16b81bccc506b3a0544a377f4031cd49da5ae12f68edba16be"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2025_43.pt",
+        "sha256": "1da2e83ac7a6b33335c808b854d49e17007cfcfddaef7e5ca3f899aa3b505f9f"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2026_17.pt",
+        "sha256": "287d49b8aa33d690e540bdf51d6aafa6598b31f0826030b5697a9fa39268cb0b"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2026_29.pt",
+        "sha256": "551868750a82675df48ab70eaffdf631f41236dd69846de0a7b5f9c6ff68bbfa"
+      },
+      {
+        "path": "baseline_v06/results_final/jepa_2026_43.pt",
+        "sha256": "cd4ccbf6efbc58f8d2c8de8124e2f0ce16fcc6372701b6ebdbcec6b52b89630c"
+      }
+    ]
+  },
+  {
+    "name": "Low-frequency Alpha",
+    "version": "V0.4b",
+    "purpose": "Ridge 20/60-day; historical artifacts only",
+    "artifacts": [
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2020.joblib",
+        "sha256": "232de1098c532b76eb9537b7ec2b1ca0ca1db5165fb4f826320222a7667d4101"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2021.joblib",
+        "sha256": "dcb8f5484e7fb14775699d5691b82be0313ddaa7a234e244ce02df2aefe31ac7"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2022.joblib",
+        "sha256": "7916fdb631959bd376ef040334536ae460d15932755ae545f9d337508e429b4f"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2023.joblib",
+        "sha256": "4fa25299e5ffa99a827171862920b76c890b074e317b5166351eef9f532d0dc1"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2024.joblib",
+        "sha256": "4aaef2ff99876772010b5c7696993f75ad50d1590e35b3eb77cff27ffaeb69c5"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2025.joblib",
+        "sha256": "8ee80deaaea556f1026b5ba7cc6d179c5091f3a70748ba98919b6d81454f3665"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_20_2026.joblib",
+        "sha256": "142305df16b57d038d97ecf5e1fe697feb08ecba2f9491b88f85c00149ae0b21"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2020.joblib",
+        "sha256": "398f7a23fc8685139fac045ab7ac2bafb4e3d5d20eb40cd772886e036ed69b4c"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2021.joblib",
+        "sha256": "f4b61a7156ba5dd7a8bd4afe5f13a7865bae22b6c28fbbfafc1588cd0f76df01"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2022.joblib",
+        "sha256": "2c803f52c59f629d595bc3170f13f2a2db13645abfae62c862cad6b3f7ddeaf3"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2023.joblib",
+        "sha256": "93a2d3b713302b743d4d8d3c4554f7eefbdeddbb245244130bd603e27fb73acf"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2024.joblib",
+        "sha256": "39965fcd78caad3ffa4ca55f1e9c8bd1bf3a7d1fa66ddf691fdcd7571f80771c"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2025.joblib",
+        "sha256": "7fecf1b34052363cc3c99fbb016ea09736ade5ff5cf1b16227e63bde7878af84"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_expanded_60_2026.joblib",
+        "sha256": "452ea0f0a0a2671329cef4825f65ac0b5c0519631bc4138ec526fd4ca0acbccf"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2020.joblib",
+        "sha256": "779b62950c4d15d61b15c298ea344298c6baf34cf7f65be7b516919a70f41490"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2021.joblib",
+        "sha256": "81735703bfcf72cf2357263f9fb61aa0cb750a73a2069d0e97f7046e23e43797"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2022.joblib",
+        "sha256": "96785982e4065e6614128a88453517a979581c7deeafd7c3d3df1f36377c0b0f"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2023.joblib",
+        "sha256": "710354f95d6f397060e7a7fbd0beed205e14fa35dae19683484318bf939a23d8"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2024.joblib",
+        "sha256": "11acae651f49e94ae8991d17486babc9c90a558464a39669d1de15b440954d07"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2025.joblib",
+        "sha256": "8ac2da2229540844c972868abb438b9d75f28dddff8d5e6f5e1d00336fa184c0"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_20_2026.joblib",
+        "sha256": "0ab924c61de373a29107028ab49b94e09c8519d28dcaadcb476568578b855ec2"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2020.joblib",
+        "sha256": "7f2037ed20e023a0179bd907826be5c0a61eac00c6e4db94503053e62b88daf9"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2021.joblib",
+        "sha256": "535d784abf2c4a977b446e65f000975a40324ad87287912a5685f3520b4aaac3"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2022.joblib",
+        "sha256": "597160d82b26dd8b43980b89b641cfcdcc125a9db461ca4b2ff10639c28aeae5"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2023.joblib",
+        "sha256": "8f908363b88e357b9a0f57fd1ded15b4d2ced4e91089bd6a59082fd469a3feb2"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2024.joblib",
+        "sha256": "7f46c5f2239d1a68eb8976ac470de3754ebcb7145c416f7a2fd00c28daac97ac"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2025.joblib",
+        "sha256": "a9f2926c3766a087912c4a4a1a09bc7f8f05030dcb19446dd5956be94b4e1b87"
+      },
+      {
+        "path": "models/alpha_v04b/ridge_original_60_2026.joblib",
+        "sha256": "d2065a7d6654249f08d281a47c1f3a985226fd16bb4a6802a18e10b7233efb41"
+      }
+    ]
+  },
+  {
+    "name": "Allocation policy",
+    "version": "V0.6",
+    "purpose": "frozen parameters and research implementation",
+    "artifacts": [
+      {
+        "path": "baseline_v06/results_final/frozen_params.joblib",
+        "sha256": "2b2c60e606392dcd57e00c1faa9271455313ce428cc19193cf913b59836e0c56"
+      },
+      {
+        "path": "baseline_v06/run.py",
+        "sha256": "49dbc5f3795725bd5e67d49db28ac5bb23660683452a341fa7a2c0e45a678cc4"
+      }
+    ]
+  },
+  {
+    "name": "Conditional risk & RL",
+    "version": "V0.7",
+    "purpose": "historical research terminal; no online retraining",
+    "artifacts": []
+  },
+  {
+    "name": "Financial World Model 3.0",
+    "version": "V1.3",
+    "purpose": "cross-asset multi-horizon predictive embeddings and historical price-taker allocation experiments; no online retraining",
+    "artifacts": [
+      {
+        "path": "research13.py",
+        "sha256": "4d5a0bd2d2a7e31b1b09cc8dc7c99e3736f0002407b19ffba19671b7bdf849bd"
+      },
+      {
+        "path": "research_runs/v13/results.json",
+        "sha256": "4547ede2c001eb14fe709cb0c2e3c6f6f58fb46bd74227c0b07b464dde4a14dc"
+      }
+    ]
+  }
+]
