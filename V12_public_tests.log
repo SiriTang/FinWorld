@@ -1,0 +1,110 @@
+test_actual_portfolio (test_agent.AgentTests.test_actual_portfolio) ... skipped 'private warehouse required'
+test_actual_price (test_agent.AgentTests.test_actual_price) ... skipped 'private warehouse required'
+test_database (test_agent.AgentTests.test_database) ... skipped 'private warehouse required'
+test_joint (test_agent.AgentTests.test_joint) ... skipped 'private warehouse required'
+test_missing_api_fallback (test_agent.AgentTests.test_missing_api_fallback) ... skipped 'private warehouse required'
+test_mock_correct (test_agent.AgentTests.test_mock_correct) ... skipped 'private warehouse required'
+test_mock_no_call (test_agent.AgentTests.test_mock_no_call) ... skipped 'private warehouse required'
+test_mock_timeout (test_agent.AgentTests.test_mock_timeout) ... skipped 'private warehouse required'
+test_mock_unlisted_tool (test_agent.AgentTests.test_mock_unlisted_tool) ... skipped 'private warehouse required'
+test_mock_wrong_asset (test_agent.AgentTests.test_mock_wrong_asset) ... skipped 'private warehouse required'
+test_multiple_shocks (test_agent.AgentTests.test_multiple_shocks) ... skipped 'private warehouse required'
+test_rate (test_agent.AgentTests.test_rate) ... skipped 'private warehouse required'
+test_reject_ambiguous (test_agent.AgentTests.test_reject_ambiguous) ... skipped 'private warehouse required'
+test_reject_ambiguous_rate (test_agent.AgentTests.test_reject_ambiguous_rate) ... skipped 'private warehouse required'
+test_reject_excess_weights (test_agent.AgentTests.test_reject_excess_weights) ... skipped 'private warehouse required'
+test_reject_historical_date (test_agent.AgentTests.test_reject_historical_date) ... skipped 'private warehouse required'
+test_reject_injection (test_agent.AgentTests.test_reject_injection) ... skipped 'private warehouse required'
+test_reject_live (test_agent.AgentTests.test_reject_live) ... skipped 'private warehouse required'
+test_reject_months (test_agent.AgentTests.test_reject_months) ... skipped 'private warehouse required'
+test_reject_multiple_symbols (test_agent.AgentTests.test_reject_multiple_symbols) ... skipped 'private warehouse required'
+test_reject_negative (test_agent.AgentTests.test_reject_negative) ... skipped 'private warehouse required'
+test_reject_shock (test_agent.AgentTests.test_reject_shock) ... skipped 'private warehouse required'
+test_reject_split (test_agent.AgentTests.test_reject_split) ... skipped 'private warehouse required'
+test_reject_trade (test_agent.AgentTests.test_reject_trade) ... skipped 'private warehouse required'
+test_reject_unknown (test_agent.AgentTests.test_reject_unknown) ... skipped 'private warehouse required'
+test_reject_unknown_preset (test_agent.AgentTests.test_reject_unknown_preset) ... skipped 'private warehouse required'
+test_reject_unknown_shock (test_agent.AgentTests.test_reject_unknown_shock) ... skipped 'private warehouse required'
+test_reject_window (test_agent.AgentTests.test_reject_window) ... skipped 'private warehouse required'
+test_scenario (test_agent.AgentTests.test_scenario) ... skipped 'private warehouse required'
+test_atomic_insert_and_repeat (test_daily11.Daily.test_atomic_insert_and_repeat) ... ok
+test_audit_staleness (test_daily11.Daily.test_audit_staleness) ... ok
+test_calendar_missing (test_daily11.Daily.test_calendar_missing) ... ok
+test_duplicates (test_daily11.Daily.test_duplicates) ... ok
+test_failed_run_no_prices (test_daily11.Daily.test_failed_run_no_prices) ... ok
+test_future_range (test_daily11.Daily.test_future_range) ... ok
+test_gap (test_daily11.Daily.test_gap) ... ok
+test_gate_distribution (test_daily11.Daily.test_gate_distribution) ... ok
+test_gate_explicit (test_daily11.Daily.test_gate_explicit) ... ok
+test_gate_hash (test_daily11.Daily.test_gate_hash) ... ok
+test_gate_manual (test_daily11.Daily.test_gate_manual) ... ok
+test_gate_no_freeze (test_daily11.Daily.test_gate_no_freeze) ... ok
+test_hash (test_daily11.Daily.test_hash) ... ok
+test_http (test_daily11.Daily.test_http) ... 127.0.0.1 - - [23/Dec/2026 11:49:16] "GET /daily HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 11:49:16] "GET /api/v1/daily HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 11:49:16] "GET /api/v1/daily/report HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 11:49:16] "GET /api/v1/daily HTTP/1.1" 403 -
+ok
+test_jump_rollback (test_daily11.Daily.test_jump_rollback) ... ok
+test_missing_code (test_daily11.Daily.test_missing_code) ... ok
+test_paper_error_does_not_erase_import (test_daily11.Daily.test_paper_error_does_not_erase_import) ... ok
+test_paper_output_guard (test_daily11.Daily.test_paper_output_guard) ... ok
+test_revision_rollback (test_daily11.Daily.test_revision_rollback) ... ok
+test_second_run_preserved (test_daily11.Daily.test_second_run_preserved) ... ok
+test_unexpected_member (test_daily11.Daily.test_unexpected_member) ... ok
+test_valid (test_daily11.Daily.test_valid) ... ok
+test_cvar (test_platform10.Knowledge.test_cvar) ... ok
+test_jepa (test_platform10.Knowledge.test_jepa) ... ok
+test_registry_metadata (test_platform10.Knowledge.test_registry_metadata) ... ok
+test_unknown (test_platform10.Knowledge.test_unknown) ... ok
+test_cash_constraint (test_platform10.Platform.test_cash_constraint) ... skipped 'private snapshot required'
+test_db_separation (test_platform10.Platform.test_db_separation) ... skipped 'private snapshot required'
+test_explicit_weights (test_platform10.Platform.test_explicit_weights) ... skipped 'private snapshot required'
+test_followup (test_platform10.Platform.test_followup) ... skipped 'private snapshot required'
+test_frozen (test_platform10.Platform.test_frozen) ... skipped 'private snapshot required'
+test_http (test_platform10.Platform.test_http) ... skipped 'private snapshot required'
+test_injection (test_platform10.Platform.test_injection) ... skipped 'private snapshot required'
+test_invalid_weights (test_platform10.Platform.test_invalid_weights) ... skipped 'private snapshot required'
+test_live_refusal (test_platform10.Platform.test_live_refusal) ... skipped 'private snapshot required'
+test_manual_ledger (test_platform10.Platform.test_manual_ledger) ... skipped 'private snapshot required'
+test_max_steps (test_platform10.Platform.test_max_steps) ... skipped 'private snapshot required'
+test_mock_multistep (test_platform10.Platform.test_mock_multistep) ... skipped 'private snapshot required'
+test_multi (test_platform10.Platform.test_multi) ... skipped 'private snapshot required'
+test_no_portfolio (test_platform10.Platform.test_no_portfolio) ... skipped 'private snapshot required'
+test_no_scenario_default (test_platform10.Platform.test_no_scenario_default) ... skipped 'private snapshot required'
+test_oversell (test_platform10.Platform.test_oversell) ... skipped 'private snapshot required'
+test_partial_failure (test_platform10.Platform.test_partial_failure) ... skipped 'private snapshot required'
+test_persistence (test_platform10.Platform.test_persistence) ... skipped 'private snapshot required'
+test_registry (test_platform10.Platform.test_registry) ... skipped 'private snapshot required'
+test_session_isolation (test_platform10.Platform.test_session_isolation) ... skipped 'private snapshot required'
+test_unknown_code (test_platform10.Platform.test_unknown_code) ... skipped 'private snapshot required'
+test_agent (test_research12.Actual.test_agent) ... skipped 'private run required'
+test_database (test_research12.Actual.test_database) ... skipped 'private run required'
+test_folds (test_research12.Actual.test_folds) ... skipped 'private run required'
+test_freeze (test_research12.Actual.test_freeze) ... skipped 'private run required'
+test_null (test_research12.Actual.test_null) ... skipped 'private run required'
+test_retrieval (test_research12.Actual.test_retrieval) ... skipped 'private run required'
+test_encoder_seed (test_research12.Audit.test_encoder_seed) ... ok
+test_encoder_train_only (test_research12.Audit.test_encoder_train_only) ... ok
+test_future_sum_alignment (test_research12.Audit.test_future_sum_alignment) ... ok
+test_holm (test_research12.Audit.test_holm) ... ok
+test_local_http_missing (test_research12.Audit.test_local_http_missing) ... 127.0.0.1 - - [23/Dec/2026 11:49:17] "GET /intelligence HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 11:49:17] "GET /api/v1/intelligence HTTP/1.1" 200 -
+127.0.0.1 - - [23/Dec/2026 11:49:17] "GET /api/v1/intelligence HTTP/1.1" 403 -
+ok
+test_no_realtime (test_research12.Audit.test_no_realtime) ... ok
+test_prefix_invariance (test_research12.Audit.test_prefix_invariance) ... ok
+test_purge (test_research12.Audit.test_purge) ... ok
+test_rankic (test_research12.Audit.test_rankic) ... ok
+test_append_idempotent (test_store.TestWarehouse.test_append_idempotent) ... ok
+test_current_session (test_store.TestWarehouse.test_current_session) ... ok
+test_duplicate_archive (test_store.TestWarehouse.test_duplicate_archive) ... ok
+test_invalid_bar (test_store.TestWarehouse.test_invalid_bar) ... ok
+test_jump_rollback (test_store.TestWarehouse.test_jump_rollback) ... ok
+test_quote_separation (test_store.TestWarehouse.test_quote_separation) ... ok
+test_revision_rollback (test_store.TestWarehouse.test_revision_rollback) ... ok
+
+----------------------------------------------------------------------
+Ran 98 tests in 3.679s
+
+OK (skipped=56)

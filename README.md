@@ -1,20 +1,24 @@
 # FinWorld — Financial World Modeling & Quantitative Research Lab
 
-**V1.1 Mist · AI-assisted research & daily operations prototype**
+**V1.2 Mist · Research Intelligence**
 
-[Product demo](https://siritang.github.io/FinWorld/) · [Case study](PRODUCT_CASE_STUDY.md) · [V1.1 application source](v11/) · [Technical setup](v11/README_V11.md) · [V1.1 release](V11_RELEASE.md) · [Daily monitor](https://siritang.github.io/FinWorld/daily.html) · [Mist theme](THEME_MIST.md)
+[Product demo](https://siritang.github.io/FinWorld/) · [Case study](PRODUCT_CASE_STUDY.md) · [V1.2 application source](v12/) · [Technical setup](v12/README_V12.md) · [V1.2 research release](V12_RELEASE.md) · [Research Intelligence](https://siritang.github.io/FinWorld/intelligence.html) · [Daily monitor](https://siritang.github.io/FinWorld/daily.html) · [Mist theme](THEME_MIST.md)
 
 FinWorld explores financial world models, cost-aware quantitative research and tool-grounded AI workflows for China markets. It integrates a local data center, historical research, portfolio risk, scenario analysis, a knowledge retrieval layer and a model registry. It does not offer live investment advice or automated trading.
 
-| V1.1 private acceptance | Result |
+| V1.2 private acceptance | Result |
 |---|---:|
 | Historical OHLC records (multiple adjustment variants) | 1,518,980 |
-| Automated software tests passed | 83 (22 new in V1.1) |
+| Automated software tests passed | 98 (15 new in V1.2) |
 | Verified model/config/source artifacts | 51 |
 | Frozen V0.6 checksum matches | 9/9 |
 | Live LLM calls / independent forward returns | none / unavailable |
 
 The data snapshot ends on 2026-12-15. V1.1 attempted a collection on 2026-12-23, but AKShare was not installed in the authoring environment: zero new rows, no independent forward returns. Daily monitoring is implemented with append-only data validation, risk alerts, and a manual corporate-action gate. The new public view is a dated status snapshot, not a running service. Previous experiments do not establish statistically significant Alpha. GitHub Pages only serves a static browser-based demo: hypothetical calculations and keyword notes. It does not access the private market DB, execute Python or run a live LLM.
+
+## V1.2 research evidence
+
+22 ETFs and 27 industry indices, five annual expanding folds (2022–2026), 971 common world-model evaluation dates and 896 sector ranking dates. Fixed-target NumPy JEPA-inspired representation, raw Ridge, PCA, mean and persistence. No clear universal model win; sector Rank IC was not statistically significant after Holm adjustment. 33/33 local Agent development cases after a real-time ambiguity guard fix. No new forward validation. See [release report](V12_RELEASE.md) and [paper provenance](v12/PAPER_REVIEW_V12.md).
 
 ## Daily research operations
 
@@ -39,6 +43,6 @@ flowchart TD
 ```
 
 ## Run locally
-See [v11/README_V11.md](v11/README_V11.md). Supply your own compatible V0.8/V0.9 private `warehouse.sqlite` (not distributed here), then `cd v11`, `python -m pip install -r requirements.txt`, `python server.py --open`. Without an API key the local deterministic mode remains available. Private model files and the frozen baseline are not distributed, so their entries remain metadata-only in the public code. Tests requiring the original private snapshot skip without it; results above are for the private release. Native Windows, Docker and a real external LLM call have not been validated. Do not expose the local service publicly.
+See [v12/README_V12.md](v12/README_V12.md). Supply your own compatible V0.8/V0.9 private `warehouse.sqlite` (not distributed here), then `cd v12`, `python -m pip install -r requirements.txt`, `python server.py --open`. Without an API key the local deterministic mode remains available. Private model files and the frozen baseline are not distributed, so their entries remain metadata-only in the public code. Tests requiring the original private snapshot skip without it; results above are for the private release. Native Windows, Docker and a real external LLM call have not been validated. Do not expose the local service publicly.
 
 AI-assisted development; project owner is responsible for understanding, testing and deploying the software. Research only. No performance guarantee. No license change assumed.

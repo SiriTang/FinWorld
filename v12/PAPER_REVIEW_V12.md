@@ -1,0 +1,18 @@
+# V1.2 Paper provenance review — 2026-12-23
+
+The uploaded PDF is a December 17, 2026 WeChat research roundup (17 pages), not the ten original papers. We read its descriptions individually and searched the original identifiers/titles. The table records the strongest independently retrieved evidence; it does not certify every empirical claim in the roundup. No paper's performance figures are imported into FinWorld's results.
+
+| # | Independent evidence | FinWorld adaptation and boundary |
+|---|---|---|
+| 01 Hermes | [arXiv:2509.23668](https://arxiv.org/abs/2509.23668), related preprint title differs slightly; [roundup OpenReview](https://openreview.net/forum?id=nMUDgtUWOF) challenged browser | Train-only selected three leading industry indices and multi-window own price factors. Not hypergraph network. |
+| 02 Stable Alpha | [NeurIPS downloads](https://nips.cc/Downloads/2026), [author's university record](https://faculty.bjtu.edu.cn/10369/); OpenReview challenged | Shrink regime-specific regressions toward pooled regression; no adversarial CASH implementation or fundamental factors. |
+| 03 RADAR | [arXiv:2609.35086](https://arxiv.org/abs/2609.35086), title and abstract independently indexed | Past-only nearest market context, empirical realized outcomes; no diffusion/news/SDF optimization. |
+| 04 DatedGPT | [arXiv:2603.11838](https://arxiv.org/abs/2603.11838), matching title and methodology | No modern LLM in historical forecasting; annual label purge, explicit cutoff. No re-training of dated language models. |
+| 05 Scalar news embedding features | [FMTS NeurIPS 2026 workshop accepted list](https://fmts-workshop.github.io/papers.html), title confirmed; original OpenReview full text challenged | 100 independent random rank-factor controls; block bootstrap and Holm correction, not a news prediction replication. |
+| 06 Wrong Clock | [FMTS NeurIPS 2026 workshop accepted list](https://fmts-workshop.github.io/papers.html), title confirmed; original OpenReview challenged | Cannot replicate event-clock order-book results without timestamped LOB/transaction data. No fabricated intraday data. |
+| 07 Towards Financial World Modeling | [arXiv:2610.09048](https://arxiv.org/abs/2610.09048), [project](https://www.financialwm.io/), [code](https://github.com/fin-ai-lab/tfwm) | Multi-task diagnostic, score both future prices and structure. Market-1T/1 Hz data and original 18 encoders not used. |
+| 08 SOCK | [arXiv:2606.05138](https://arxiv.org/abs/2606.05138), [Imperial institutional record](https://spiral.imperial.ac.uk/entities/publication/ce77459c-8ea4-4f5f-955b-d08ab33a0cee) | Real historical scenario paths only; no generated price paths presented as observations. |
+| 09 LiveOption | [arXiv:2609.33470](https://arxiv.org/abs/2609.33470), [project](https://liveoption.github.io/index.html?lang=en) | Test task validity, risk labeling, source and tool output. No option-chain data or actual option strategy assessment. |
+| 10 BankerToolBench | [arXiv:2604.11304](https://arxiv.org/abs/2604.11304) | Evaluate tool routes, independent calculation cross-check, source reference, refusal and repeat consistency. Not banker-reviewed real investment banking tasks. |
+
+Important correction: the FMTS workshop's own page states it is non-archival. The two workshop titles #05/#06 appear on its list; do not assume all ten are main-track proceedings papers. For #01, #02, #04, #05, #06, the supplied OpenReview links returned browser verification or were not fully retrievable; independent title/abstract/list evidence is not full-text methods verification. Numerical claims from the roundup were not needed and are not independently reproduced. Other retrieved original abstract pages establish topic/method, not full replication of results.

@@ -1,0 +1,10 @@
+[
+ {"id":"paper-ijepa","title":"I-JEPA（2023）论文摘要笔记","source":"https://arxiv.org/abs/2301.08243","text":"JEPA 联合嵌入预测架构：I-JEPA 是非生成式图像自监督学习，通过上下文表征预测目标区域的表征，而不是重建全部像素。金融用途需单独验证，视觉实验不证明金融 Alpha。"},
+ {"id":"paper-vjepa2","title":"V-JEPA 2（2025）论文摘要笔记","source":"https://arxiv.org/abs/2506.09985","text":"V-JEPA 2 在视频上学习潜在表征，用于理解、预测与规划；行动条件版本利用机器人轨迹后训练。FinWorld 的小资金情景推演假设投资者不改变市场价格，不是该机器人世界模型的直接复现。"},
+ {"id":"api-tools","title":"Function Calling 官方文档笔记","source":"https://developers.openai.com/api/docs/guides/function-calling","text":"Function Calling 工具调用让语言模型选择结构化函数及参数，由应用程序实际执行。FinWorld 验证工具白名单与本地解析一致性，报告数字来自工具而非模型自由生成。"},
+ {"id":"fw-risk","title":"FinWorld 风险指标口径","source":"FinWorld/README_V09.md · API and tools","text":"VaR 是历史损失分位数；CVaR 为最差 ceil(5%×N) 个日收益损失的平均值。年化波动率为日收益标准差乘 sqrt(252)。最大回撤是净值相对历史峰值的最大跌幅。静态权重每日再平衡的价格收益代理不包含分红、费用或真实成交。"},
+ {"id":"fw-freeze","title":"FinWorld V0.6 冻结协议","source":"baseline_v06/freeze.json","text":"冻结日期 2026-12-16，初始本金10000元，每20个交易日调仓，9个ETF研究账户。必须验证冻结文件哈希，新增行情不能直接当作模拟盘收益；另行执行冻结引擎。"},
+ {"id":"fw-bias","title":"FinWorld 研究偏差与限制","source":"FinWorld/README_V09.md · Public release / API and tools","text":"历史不复权价格可能受分红、份额折算影响。没有全市场时点股票池就不能彻底排除幸存者偏差。已反复使用的历史区间不是独立前向验证。不得将历史收益描述为未来收益。"},
+ {"id":"fw-scenario","title":"FinWorld 情景推演","source":"FinWorld/README_V09.md · API and tools","text":"情景压力测试使用静态权重乘以明确假设冲击；未指定资产冲击为零。利率预设上升100bp、假设债券久期4；不包含交易费用、流动性或市场冲击反馈。情景计算不是预测。"},
+ {"id":"fw-alpha","title":"FinWorld Alpha 研究模型登记","source":"FinWorld V0.4b/train.py 与 V0.6/README.md","text":"低频 Alpha 使用岭回归预测20日、60日相对收益，配合年度时间隔离。ETF JEPA 学习跨资产表征，风险平价与 HRP 是配置方法。市场表征预测不是直接证明选股超额收益。"}
+]
