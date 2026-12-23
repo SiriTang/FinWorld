@@ -1,0 +1,9 @@
+*.sqlite*
+*.zip
+*.png
+*.log
+baseline_v06/
+models/alpha_v04b/
+__pycache__/
+.git/
+.env*
